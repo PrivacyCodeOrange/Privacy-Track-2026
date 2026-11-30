@@ -1,0 +1,184 @@
+[
+    {
+        "name": "Husteemah",
+        "events": [
+            {
+                "type": "quiz",
+                "date": "06.10.2026",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "name": "andywong31",
+        "events": [
+            {
+                "type": "quiz",
+                "date": "06.10.2026",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "name": "Captain Levi",
+        "events": [
+            {
+                "type": "quiz",
+                "date": "06.10.2026",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "name": "Alex",
+        "events": [
+            {
+                "type": "quiz",
+                "date": "06.10.2026",
+                "points": 2
+            }
+        ]
+    },
+    {
+        "name": "Harris",
+        "events": [
+            {
+                "type": "quiz",
+                "date": "06.10.2026",
+                "points": 2
+            }
+        ]
+    },
+    {
+        "name": "YH",
+        "events": [
+            {
+                "type": "quiz",
+                "date": "06.10.2026",
+                "points": 1
+            }
+        ]
+    },
+    {
+        "name": "stonepillar",
+        "events": [
+            {
+                "type": "quiz",
+                "date": "06.10.2026",
+                "points": 1
+            }
+        ]
+    },
+
+    {
+        "name": "Steven",
+        "events": [
+            {
+                "type": "quiz",
+                "date": "20.10.2026",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "name": "Husteemah",
+        "events": [
+            {
+                "type": "quiz",
+                "date": "20.10.2026",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "name": "Alex",
+        "events": [
+            {
+                "type": "quiz",
+                "date": "20.10.2026",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "name": "Harris",
+        "events": [
+            {
+                "type": "quiz",
+                "date": "20.10.2026",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "name": "Captain Levi",
+        "events": [
+            {
+                "type": "quiz",
+                "date": "20.10.2026",
+                "points": 2
+            }
+        ]
+    },
+    {
+        "name": "bitch",
+        "events": [
+            {
+                "type": "quiz",
+                "date": "19.11.2026",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "name": "Harris",
+        "events": [
+            {
+                "type": "quiz",
+                "date": "19.11.2026",
+                "points": 3
+            }
+        ]
+    },
+    {
+        "name": "Captain Levi",
+        "events": [
+            {
+                "type": "pr",
+                "status": "closed",
+                "date": "20.10.2026",
+                "merge_date": "",
+                "points": 20,
+                "url": "https://github.com/payjoin/rust-payjoin/pull/1998",
+                "github_username": "CaptainLevi2k04"
+            }
+        ]
+    },
+    {
+        "name": "AdityaKaushal17",
+        "events": [
+            {
+                "type": "pr",
+                "status": "merged",
+                "date": "18.11.2026",
+                "merge_date": "18.11.2026",
+                "points": 40,
+                "url": "https://github.com/payjoin/rust-payjoin/pull/2058",
+                "github_username": "AdityaKaushal17"
+            }
+        ]
+    },
+    {
+        "name": "AdityaKaushal17",
+        "events": [
+            {
+                "type": "review",
+                "status": "reviewed",
+                "date": "18.11.2026",
+                "points": 15,
+                "url": "https://github.com/bitcoindevkit/bdk-sp/pull/80#issuecomment-6975641438",
+                "github_username": "AdityaKaushal17"
+            }
+        ]
+    }
+]
