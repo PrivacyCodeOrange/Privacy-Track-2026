@@ -180,5 +180,18 @@
                 "github_username": "AdityaKaushal17"
             }
         ]
+    },
+    {
+        "name": "skaunov",
+        "events": [
+            {
+                "type": "pr",
+                "status": "open",
+                "date": "30.11.2026",
+                "points": 20,
+                "url": "https://github.com/cygnet3/spdk/pull/204",
+                "github_username": "skaunov"
+            }
+        ]
     }
 ]
