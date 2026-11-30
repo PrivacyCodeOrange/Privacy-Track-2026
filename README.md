@@ -10,24 +10,17 @@ _Last updated: 2026.11.30_
 
 | Rank | Player | Score |
 |------|--------|-------|
-| 1 | AdityaKaushal17 | 40 |
-| 2 | Captain Levi | 20 |
+| 1 | AdityaKaushal17 | 55 |
+| 2 | Captain Levi | 25 |
 | 3 | skaunov | 20 |
-| 4 | AdityaKaushal17 | 15 |
-| 5 | Husteemah | 3 |
-| 6 | andywong31 | 3 |
-| 7 | Captain Levi | 3 |
+| 4 | Harris | 8 |
+| 5 | Husteemah | 6 |
+| 6 | Alex | 5 |
+| 7 | andywong31 | 4 |
 | 8 | Steven | 3 |
-| 9 | Husteemah | 3 |
-| 10 | Alex | 3 |
-| 11 | Harris | 3 |
-| 12 | bitch | 3 |
-| 13 | Harris | 3 |
-| 14 | Alex | 2 |
-| 15 | Harris | 2 |
-| 16 | Captain Levi | 2 |
-| 17 | YH | 1 |
-| 18 | stonepillar | 1 |
+| 9 | bitch | 3 |
+| 10 | YH | 1 |
+| 11 | stonepillar | 1 |
 
 *Resets every 6 months. Next reset: April 2027*
 
