@@ -12,21 +12,22 @@ _Last updated: 2026.11.30_
 |------|--------|-------|
 | 1 | AdityaKaushal17 | 40 |
 | 2 | Captain Levi | 20 |
-| 3 | AdityaKaushal17 | 15 |
-| 4 | Husteemah | 3 |
-| 5 | andywong31 | 3 |
-| 6 | Captain Levi | 3 |
-| 7 | Steven | 3 |
-| 8 | Husteemah | 3 |
-| 9 | Alex | 3 |
-| 10 | Harris | 3 |
-| 11 | bitch | 3 |
-| 12 | Harris | 3 |
-| 13 | Alex | 2 |
-| 14 | Harris | 2 |
-| 15 | Captain Levi | 2 |
-| 16 | YH | 1 |
-| 17 | stonepillar | 1 |
+| 3 | skaunov | 20 |
+| 4 | AdityaKaushal17 | 15 |
+| 5 | Husteemah | 3 |
+| 6 | andywong31 | 3 |
+| 7 | Captain Levi | 3 |
+| 8 | Steven | 3 |
+| 9 | Husteemah | 3 |
+| 10 | Alex | 3 |
+| 11 | Harris | 3 |
+| 12 | bitch | 3 |
+| 13 | Harris | 3 |
+| 14 | Alex | 2 |
+| 15 | Harris | 2 |
+| 16 | Captain Levi | 2 |
+| 17 | YH | 1 |
+| 18 | stonepillar | 1 |
 
 *Resets every 6 months. Next reset: April 2027*
 
@@ -34,6 +35,7 @@ _Last updated: 2026.11.30_
 
 | Contributor | Type | Date | Status | Link |
 |-------------|------|------|--------|------|
+| @skaunov | PR | 30.11.2026 | Open | [View](https://github.com/cygnet3/spdk/pull/204) |
 | @AdityaKaushal17 | PR | 18.11.2026 | Merged - 18.11.2026 | [View](https://github.com/payjoin/rust-payjoin/pull/2058) |
 | @AdityaKaushal17 | Review | 18.11.2026 | Reviewed | [View](https://github.com/bitcoindevkit/bdk-sp/pull/80#issuecomment-6975641438) |
 | @CaptainLevi2k04 | PR | 20.10.2026 | Closed | [View](https://github.com/payjoin/rust-payjoin/pull/1998) |
