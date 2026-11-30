@@ -6,6 +6,11 @@
                 "type": "quiz",
                 "date": "06.10.2026",
                 "points": 3
+            },
+            {
+                "type": "quiz",
+                "date": "20.10.2026",
+                "points": 3
             }
         ]
     },
@@ -16,6 +21,11 @@
                 "type": "quiz",
                 "date": "06.10.2026",
                 "points": 3
+            },
+            {
+                "type": "quiz",
+                "date": "20.10.2026",
+                "points": 1
             }
         ]
     },
@@ -26,6 +36,20 @@
                 "type": "quiz",
                 "date": "06.10.2026",
                 "points": 3
+            },
+            {
+                "type": "quiz",
+                "date": "20.10.2026",
+                "points": 2
+            },
+            {
+                "type": "pr",
+                "status": "closed",
+                "date": "20.10.2026",
+                "merge_date": "",
+                "points": 20,
+                "url": "https://github.com/payjoin/rust-payjoin/pull/1998",
+                "github_username": "CaptainLevi2k04"
             }
         ]
     },
@@ -36,6 +60,11 @@
                 "type": "quiz",
                 "date": "06.10.2026",
                 "points": 2
+            },
+            {
+                "type": "quiz",
+                "date": "20.10.2026",
+                "points": 3
             }
         ]
     },
@@ -46,6 +75,16 @@
                 "type": "quiz",
                 "date": "06.10.2026",
                 "points": 2
+            },
+            {
+                "type": "quiz",
+                "date": "20.10.2026",
+                "points": 3
+            },
+            {
+                "type": "quiz",
+                "date": "19.11.2026",
+                "points": 3
             }
         ]
     },
@@ -81,76 +120,12 @@
         ]
     },
     {
-        "name": "Husteemah",
-        "events": [
-            {
-                "type": "quiz",
-                "date": "20.10.2026",
-                "points": 3
-            }
-        ]
-    },
-    {
-        "name": "Alex",
-        "events": [
-            {
-                "type": "quiz",
-                "date": "20.10.2026",
-                "points": 3
-            }
-        ]
-    },
-    {
-        "name": "Harris",
-        "events": [
-            {
-                "type": "quiz",
-                "date": "20.10.2026",
-                "points": 3
-            }
-        ]
-    },
-    {
-        "name": "Captain Levi",
-        "events": [
-            {
-                "type": "quiz",
-                "date": "20.10.2026",
-                "points": 2
-            }
-        ]
-    },
-    {
         "name": "bitch",
         "events": [
             {
                 "type": "quiz",
                 "date": "19.11.2026",
                 "points": 3
-            }
-        ]
-    },
-    {
-        "name": "Harris",
-        "events": [
-            {
-                "type": "quiz",
-                "date": "19.11.2026",
-                "points": 3
-            }
-        ]
-    },
-    {
-        "name": "Captain Levi",
-        "events": [
-            {
-                "type": "pr",
-                "status": "closed",
-                "date": "20.10.2026",
-                "merge_date": "",
-                "points": 20,
-                "url": "https://github.com/payjoin/rust-payjoin/pull/1998",
-                "github_username": "CaptainLevi2k04"
             }
         ]
     },
@@ -165,12 +140,7 @@
                 "points": 40,
                 "url": "https://github.com/payjoin/rust-payjoin/pull/2058",
                 "github_username": "AdityaKaushal17"
-            }
-        ]
-    },
-    {
-        "name": "AdityaKaushal17",
-        "events": [
+            },
             {
                 "type": "review",
                 "status": "reviewed",
