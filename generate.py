@@ -1,4 +1,6 @@
 import json
+import os
+import subprocess
 from datetime import datetime
 from pathlib import Path
 
@@ -6,6 +8,31 @@ from pathlib import Path
 DATA_JSON_INPUT = "data.json"
 TEMPLATE_PATH = "template.md"
 README_PATH = "README.md"
+README_MEATADA_PATH = Path(".github/readme-source.json")
+
+
+def get_source_commit() -> str:
+    # GitHub Actions provides the commit SHA through GITHUB_SHA.
+    commit = os.getenv("GITHUB_SHA")
+
+    if commit:
+        return commit
+
+    # Otherwise, use the current local Git commit.
+    return subprocess.check_output(
+        ["git", "rev-parse", "HEAD"],
+        text=True
+    ).strip()
+
+
+def update_source_metadata():
+    metadata = {
+        "commit": get_source_commit(),
+        "generated_at": datetime.now().astimezone().isoformat()
+    }
+
+    README_MEATADA_PATH.parent.mkdir(parents=True, exist_ok=True)
+    README_MEATADA_PATH.write_text(json.dumps(metadata, indent=4), encoding="utf-8")
 
 
 def load_users(filepath: str) -> list:
@@ -125,6 +152,8 @@ def main():
 
     with open(README_PATH, "w", encoding="utf-8") as file:
         file.write(markdown)
+
+    update_source_metadata()
 
     print(f"{README_PATH} generated successfully!")
 
