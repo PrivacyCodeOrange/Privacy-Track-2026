@@ -6,21 +6,21 @@ The workshops are also recorded at: https://www.youtube.com/watch?v=lsgyE7OxpsM&
 
 ## Leaderboard
 
-_Last updated: 2026.11.30_
+_Last updated: 2026.12.01_
 
 | Rank | Player | Score |
 |------|--------|-------|
 | 1 | AdityaKaushal17 | 55 |
 | 2 | Captain Levi | 25 |
 | 3 | skaunov | 20 |
-| 4 | Harris | 8 |
-| 5 | Husteemah | 6 |
-| 6 | Alex | 5 |
-| 7 | andywong31 | 4 |
-| 8 | Steven | 3 |
-| 9 | bitch | 3 |
-| 10 | YH | 1 |
-| 11 | stonepillar | 1 |
+| 4 | Alex | 8 |
+| 5 | Harris | 8 |
+| 6 | andywong31 | 7 |
+| 7 | Husteemah | 6 |
+| 8 | stonepillar | 4 |
+| 9 | Steven | 3 |
+| 10 | bitch | 3 |
+| 11 | YH | 1 |
 
 *Resets every 6 months. Next reset: April 2027*
 
