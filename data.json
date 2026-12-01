@@ -26,6 +26,11 @@
                 "type": "quiz",
                 "date": "20.10.2026",
                 "points": 1
+            },
+            {
+                "type": "quiz",
+                "date": "1.12.2026",
+                "points": 3
             }
         ]
     },
@@ -64,6 +69,11 @@
             {
                 "type": "quiz",
                 "date": "20.10.2026",
+                "points": 3
+            },
+            {
+                "type": "quiz",
+                "date": "1.12.2026",
                 "points": 3
             }
         ]
@@ -105,6 +115,11 @@
                 "type": "quiz",
                 "date": "06.10.2026",
                 "points": 1
+            },
+            {
+                "type": "quiz",
+                "date": "1.12.2026",
+                "points": 3
             }
         ]
     },
